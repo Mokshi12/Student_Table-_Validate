@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Alice Johnson",   "email": "alice@university.edu",  "age": 21 },
+  { "id": 2, "name": "Bob Martinez",    "email": "bob@university.edu",    "age": 23 },
+  { "id": 3, "name": "Clara Thompson",  "email": "clara@university.edu",  "age": 20 },
+  { "id": 4, "name": "David Kim",       "email": "david@university.edu",  "age": 22 },
+  { "id": 5, "name": "Emma Davis",      "email": "emma@university.edu",   "age": 19 },
+  { "id": 6, "name": "Felix Okafor",    "email": "felix@university.edu",  "age": 24 },
+  { "id": 7, "name": "Grace Liu",       "email": "grace@university.edu",  "age": 21 },
+  { "id": 8, "name": "Henry Wilson",    "email": "henry@university.edu",  "age": 25 }
+]
